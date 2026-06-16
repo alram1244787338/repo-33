@@ -1,0 +1,31 @@
+en:
+  date:
+    formats:
+      default:
+        "%m/%d/%Y"
+      with_weekday:
+        "%a %m/%d/%y"
+      administrate_date_default:
+        "%m/%d/%Y"
+
+  helpers:
+    label:
+      order:
+        address: Address
+        details: Details
+
+  time:
+    formats:
+      default:
+        "%a, %b %-d, %Y at %r"
+      date:
+        "%b %-d, %Y"
+      short:
+        "%B %d"
+      administrate_datetime_default:
+        "%a, %b %-d, %Y at %r"
+      administrate_time_default:
+        "%I:%M%p"
+
+  titles:
+    application: Administrate-prototype
